@@ -1,4 +1,3 @@
-
 Install ZSH and set it as default shell for the [ansible_user](https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html#connection-variables).
 
 * Install the zsh package.
