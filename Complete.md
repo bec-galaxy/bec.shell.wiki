@@ -3,7 +3,7 @@ Full example of a zsh shell.
 * Install the zsh package.
 * Set zsh as default shell for the specified users.
 * Distribute a custom `.zshrc` for each user.
-* Install [autosuggestions](https://github.com/zsh-users/zsh-autosuggestions#zsh-autosuggestions), [syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting#zsh-syntax-highlighting-) and [exa](https://github.com/ogham/exa).
+* Install [autosuggestions](https://github.com/zsh-users/zsh-autosuggestions#zsh-autosuggestions), [syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting#zsh-syntax-highlighting-) and [eza](https://eza.rocks).
 * Set `history`, `color` and `cd` settings.
 
 `main.yml` file in your **project folder**:
@@ -48,8 +48,8 @@ Full example of a zsh shell.
 autoload colors && colors
 
 {% raw %}
-PROMPT="%{%F{40}%}%n@%m"
-PROMPT+="%{$fg[cyan]%} %c %(?:%{$fg[cyan]%}%# :%{$fg[red]%}%# )%{$reset_color%}"
+PROMPT="%(?:%{$fg_bold[green]%}➜ :%{$fg_bold[red]%}➜ )"
+PROMPT+=" %{$fg[cyan]%}%c%{$reset_color%} "
 {% endraw %}
 
 source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
