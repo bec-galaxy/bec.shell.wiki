@@ -11,6 +11,6 @@ Here are a few examples of how this role can be used.
 
 ## Preview
 
-An preview of the configuration in last example:
+An preview of the configuration from the [last example](https://github.com/bec-galaxy/bec.shell/wiki/Complete):
 ![zsh console](https://raw.githubusercontent.com/patbec/zsh-console-icons/master/zsh-console.svg)
 <sub>You can find the used [ANSI console colors here](https://github.com/patbec/zsh-console-icons#colors).</sub>
