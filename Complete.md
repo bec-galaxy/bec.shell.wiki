@@ -24,7 +24,7 @@ Full example of a zsh shell.
         filename: ".zshrc"
 
     zsh_dependencies:
-      - exa
+      - eza
       - zsh-autosuggestions
       - zsh-syntax-highlighting
 
@@ -55,9 +55,9 @@ PROMPT+="%{$fg[cyan]%} %c %(?:%{$fg[cyan]%}%# :%{$fg[red]%}%# )%{$reset_color%}"
 source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-alias ls='exa --group-directories-first'
-alias ll='exa --group-directories-first -a -l -b -g -F -G'
-alias lx='exa --group-directories-first -a -l -b -g -h -H -i -m -S --time-style=long-iso'
+alias ls='eza --group-directories-first'
+alias ll='eza --group-directories-first -a -l -b -g -F -G'
+alias lx='eza --group-directories-first -a -l -b -g -h -H -i -m -S --time-style=long-iso'
 
 HISTFILE="$HOME/.zsh_history"
 HISTSIZE=50000
